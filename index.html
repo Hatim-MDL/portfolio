@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HATIM | Professional Male Model | Fashion Portfolio</title>
+    <link rel="icon" type="image/jpeg" href="image10.jpeg">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="Styles.css">
+</head>
+<body class="bg-black text-white">
+    <!-- NAVBAR -->
+    <nav class="fixed top-0 w-full z-50 bg-black/85 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="brand-heading text-left">
+                    <div class="text-2xl font-light tracking-widest brand-title">HATIM</div>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex gap-8 items-center">
+                    <a href="#home" class="nav-link">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#portfolio" class="nav-link">Portfolio</a>
+                    <a href="#stats" class="nav-link">Stats</a>
+                    <a href="#videos" class="nav-link">Videos</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+
+                <!-- Social Icons -->
+                <div class="hidden md:flex gap-4">
+                    <a href="https://www.instagram.com/_hatimofficial?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="top-social-icon instagram w-8 h-8 border border-gray-400 rounded-full flex items-center justify-center transition">
+                        <i class="fab fa-instagram text-sm"></i>
+                    </a>
+                    <a href="https://m.facebook.com/hatim.messi.338/?http_ref=eyJ0cyI6IjE3Nzk5Njk4NDUwNzAiLCJyIjoiaHR0cHM6XC9cL3d3dy5nb29nbGUuY29tXC8ifQ%3D%3D" target="_blank" class="top-social-icon facebook w-8 h-8 border border-gray-400 rounded-full flex items-center justify-center transition">
+                        <i class="fab fa-facebook text-sm"></i>
+                    </a>
+                                        <a href="https://www.tiktok.com/@hatimoffic?_r=1&_t=ZS-96mSblkVKlD" target="_blank" class="top-social-icon tiktok w-8 h-8 border border-gray-400 rounded-full flex items-center justify-center transition">
+                        <i class="fab fa-tiktok text-sm"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <button class="md:hidden" id="mobileMenuBtn">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden bg-black border-t border-white/10">
+            <div class="px-4 py-4 space-y-4">
+                <a href="#home" class="block text-sm uppercase tracking-wider">Home</a>
+                <a href="#about" class="block text-sm uppercase tracking-wider">About</a>
+                <a href="#portfolio" class="block text-sm uppercase tracking-wider">Portfolio</a>
+                <a href="#stats" class="block text-sm uppercase tracking-wider">Stats</a>
+                <a href="#videos" class="block text-sm uppercase tracking-wider">Videos</a>
+                <a href="#contact" class="block text-sm uppercase tracking-wider">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative h-screen flex items-center justify-center bg-gradient-to-br from-black via-gray-900 to-black overflow-hidden pt-16">
+        <div class="hero-effect-overlay"></div>
+        <div class="absolute w-96 h-96 bg-white/5 rounded-full top-0 right-0 transform -translate-y-1/2 translate-x-1/4 float-animation"></div>
+        
+        <div class="text-center z-10 px-4">
+            <div class="fade-in-up text-sm uppercase tracking-widest text-gray-400 mb-4" style="animation-delay: 0.2s;">
+                Premium Fashion
+            </div>
+            <h1 class="hero-title fade-in-up mb-4" style="animation-delay: 0.4s;">HATIM</h1>
+            <p class="fade-in-up text-xl text-gray-400 max-w-2xl mx-auto mb-8 font-light" style="animation-delay: 0.6s;">
+                Professional Male Model | Editorial | Runway | Commercial
+            </p>
+            <div class="fade-in-up flex flex-col sm:flex-row gap-4 justify-center" style="animation-delay: 0.8s;">
+                <button class="px-8 py-3 bg-white text-black uppercase tracking-wider font-medium hover:bg-gray-200 transition" onclick="document.getElementById('portfolio').scrollIntoView({behavior: 'smooth'})">
+                    View Portfolio
+                </button>
+                <button class="px-8 py-3 border-2 border-white text-white uppercase tracking-wider font-medium btn-fill relative" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                    Get in Touch
+                </button>
+            </div>
+        </div>
+
+        <div class="absolute bottom-8 left-1/2 bounce-animation">
+            <svg class="w-6 h-6 stroke-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-20 px-4 max-w-7xl mx-auto">
+        <h2 class="section-title mb-16">About Me</h2>
+        
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="aspect-video md:aspect-[3/4] bg-gradient-to-br from-gray-900 to-black rounded overflow-hidden group">
+                <img src="image1.jpeg" alt="Model" class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+            </div>
+
+            <div>
+                <h3 class="text-2xl font-light mb-6 tracking-wide">Professional Excellence & Versatility</h3>
+                <p class="text-gray-400 mb-4 leading-relaxed font-light">
+                    With over 2 years of experience in the international fashion industry, I bring a unique blend of professionalism, versatility, and an innate understanding of the craft. My portfolio spans high-end editorial work, luxury brand campaigns, and prestigious runway shows across Fes.
+                </p>
+                <p class="text-gray-400 mb-8 leading-relaxed font-light">
+                    I specialize in editorial fashion, commercial campaigns, and runway presentations. My commitment to excellence and meticulous attention to detail has resulted in collaborations with some of the world's most prestigious fashion houses and photographers.
+                </p>
+
+                <div class="grid grid-cols-3 gap-4">
+                    <div class="glass-effect p-4 rounded text-center">
+                        <div class="text-3xl font-light mb-2"><span class="count-up" data-target="2">0</span>+</div>
+                        <div class="text-xs uppercase tracking-wider text-gray-400">Years Experience</div>
+                    </div>
+                    <div class="glass-effect p-4 rounded text-center">
+                        <div class="text-3xl font-light mb-2"><span class="count-up" data-target="100">0</span>+</div>
+                        <div class="text-xs uppercase tracking-wider text-gray-400">Major Campaigns</div>
+                    </div>
+                    <div class="glass-effect p-4 rounded text-center">
+                        <div class="text-3xl font-light mb-2"><span class="count-up" data-target="30">0</span>+</div>
+                        <div class="text-xs uppercase tracking-wider text-gray-400">Runway Shows</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section id="portfolio" class="py-20 px-4 max-w-7xl mx-auto">
+        <h2 class="section-title mb-12">Portfolio</h2>
+
+        <!-- Filter Buttons -->
+        <div class="flex flex-wrap gap-6 justify-center mb-12">
+            <button class="filter-btn filter-active uppercase text-sm tracking-wider" data-filter="all">All Work</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <!-- Editorial 1 -->
+            <div class="gallery-item relative aspect-square bg-gray-900 rounded overflow-hidden cursor-pointer group" data-category="editorial">
+                <img src="image2.jpeg" alt="Portfolio" class="w-full h-full object-cover transition duration-300">
+                <div class="gallery-item-overlay rounded">
+                    <div class="text-center">
+                        <h4 class="text-xl font-light mb-2"> Pain built me </h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Commercial 1 -->
+            <div class="gallery-item relative aspect-square bg-gray-900 rounded overflow-hidden cursor-pointer group" data-category="commercial">
+                <img src="image3.jpeg" alt="Portfolio" class="w-full h-full object-cover transition duration-300">
+                <div class="gallery-item-overlay rounded">
+                    <div class="text-center">
+                        <h4 class="text-xl font-light mb-2">Mind over body</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Streetwear 1 -->
+            <div class="gallery-item relative aspect-square bg-gray-900 rounded overflow-hidden cursor-pointer group" data-category="streetwear">
+                <img src="image9.jpeg" alt="Portfolio" class="w-full h-full object-cover transition duration-300">
+                <div class="gallery-item-overlay rounded">
+                    <div class="text-center">
+                        <h4 class="text-xl font-light mb-2">Shadow soul</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lifestyle 1 -->
+            <div class="gallery-item relative aspect-square bg-gray-900 rounded overflow-hidden cursor-pointer group" data-category="lifestyle">
+                <img src="image10.jpeg" alt="Portfolio" class="w-full h-full object-cover transition duration-300">
+                <div class="gallery-item-overlay rounded">
+                    <div class="text-center">
+                        <h4 class="text-xl font-light mb-2">Lost thoughts</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Editorial 2 -->
+            <div class="gallery-item relative aspect-square bg-gray-900 rounded overflow-hidden cursor-pointer group" data-category="editorial">
+                <img src="image11.jpeg" alt="Portfolio" class="w-full h-full object-cover transition duration-300">
+                <div class="gallery-item-overlay rounded">
+                    <div class="text-center">
+                        <h4 class="text-xl font-light mb-2">Silent strength</h4>
+                    </div>
+                </div>
+            </div>
+                   <div class="gallery-item relative aspect-square bg-gray-900 rounded overflow-hidden cursor-pointer group" data-category="editorial">
+                <img src="image12.jpeg" alt="Portfolio" class="w-full h-full object-cover transition duration-300">
+                <div class="gallery-item-overlay rounded">
+                    <div class="text-center">
+                        <h4 class="text-xl font-light mb-2">Silent strength</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Commercial 2 -->
+            <div class="gallery-item relative aspect-square bg-gray-900 rounded overflow-hidden cursor-pointer group" data-category="commercial">
+                <img src="image16.jpeg" alt="Portfolio" class="w-full h-full object-cover transition duration-300">
+                <div class="gallery-item-overlay rounded">
+                    <div class="text-center">
+                        <h4 class="text-xl font-light mb-2">Choting</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Streetwear 2 -->
+            <div class="gallery-item relative aspect-square bg-gray-900 rounded overflow-hidden cursor-pointer group" data-category="streetwear">
+                <img src="image5.jpeg" alt="Portfolio" class="w-full h-full object-cover transition duration-300">
+                <div class="gallery-item-overlay rounded">
+                    <div class="text-center">
+                        <h4 class="text-xl font-light mb-2">Built different</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lifestyle 2 -->
+            <div class="gallery-item relative aspect-square bg-gray-900 rounded overflow-hidden cursor-pointer group" data-category="lifestyle">
+                <img src="image6.jpeg" alt="Portfolio" class="w-full h-full object-cover transition duration-300">
+                <div class="gallery-item-overlay rounded">
+                    <div class="text-center">
+                        <h4 class="text-xl font-light mb-2">Details make the man </h4>
+                    </div>
+                </div>
+            </div>
+                        <div class="gallery-item relative aspect-square bg-gray-900 rounded overflow-hidden cursor-pointer group" data-category="lifestyle">
+                <img src="image7.jpeg" alt="Portfolio" class="w-full h-full object-cover transition duration-300">
+                <div class="gallery-item-overlay rounded">
+                    <div class="text-center">
+                        <h4 class="text-xl font-light mb-2">Watching everything</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="gallery-item relative aspect-square bg-gray-900 rounded overflow-hidden cursor-pointer group" data-category="lifestyle">
+                <img src="image8.jpeg" alt="Portfolio" class="w-full h-full object-cover transition duration-300">
+                <div class="gallery-item-overlay rounded">
+                    <div class="text-center">
+                        <h4 class="text-xl font-light mb-2">Lost in the details </h4>
+                    </div>
+                </div>
+         </div>
+           <div class="gallery-item relative aspect-square bg-gray-900 rounded overflow-hidden cursor-pointer group" data-category="lifestyle">
+                <img src="image13.jpeg" alt="Portfolio" class="w-full h-full object-cover transition duration-300">
+                <div class="gallery-item-overlay rounded">
+                    <div class="text-center">
+                        <h4 class="text-xl font-light mb-2">Focused energy </h4>
+                    </div>
+                </div>
+         </div>
+           <div class="gallery-item relative aspect-square bg-gray-900 rounded overflow-hidden cursor-pointer group" data-category="lifestyle">
+                <img src="image14.jpeg" alt="Portfolio" class="w-full h-full object-cover transition duration-300">
+                <div class="gallery-item-overlay rounded">
+                    <div class="text-center">
+                        <h4 class="text-xl font-light mb-2">Silent presence</h4>
+                    </div>
+                </div>
+         </div>
+           <div class="gallery-item relative aspect-square bg-gray-900 rounded overflow-hidden cursor-pointer group" data-category="lifestyle">
+                <img src="image4.jpeg" alt="Portfolio" class="w-full h-full object-cover transition duration-300">
+                <div class="gallery-item-overlay rounded">
+                    <div class="text-center">
+                        <h4 class="text-xl font-light mb-2">Less talk, More presence</h4>
+                    </div>
+                </div>
+                </div>
+                <div class="gallery-item relative aspect-square bg-gray-900 rounded overflow-hidden cursor-pointer group" data-category="lifestyle">
+                <img src="image17.jpeg" alt="Portfolio" class="w-full h-full object-cover transition duration-300">
+                <div class="gallery-item-overlay rounded">
+                    <div class="text-center">
+                        <h4 class="text-xl font-light mb-2">Too real to fake</h4>
+                    </div>
+                </div>
+                </div>
+                <div class="gallery-item relative aspect-square bg-gray-900 rounded overflow-hidden cursor-pointer group" data-category="lifestyle">
+                <img src="image18.jpeg" alt="Portfolio" class="w-full h-full object-cover transition duration-300">
+                <div class="gallery-item-overlay rounded">
+                    <div class="text-center">
+                        <h4 class="text-xl font-light mb-2">No noise. Just aura</h4>
+                    </div>
+                </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- STATS SECTION -->
+    <section id="stats" class="py-20 px-4 border-y border-white/10 bg-gradient-to-b from-black to-gray-900/50">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="section-title mb-16">Modeling Statistics</h2>
+            
+            <div class="grid md:grid-cols-3 lg:grid-cols-6 gap-4">
+                <div class="stat-card glass-effect p-6 rounded text-center">
+                    <div class="text-3xl font-light mb-2"><span class="count-up" data-target="187">0</span>cm</div>
+                    <div class="text-xs uppercase tracking-wider text-gray-400">Height</div>
+                </div>
+                <div class="stat-card glass-effect p-6 rounded text-center">
+                    <div class="text-3xl font-light mb-2"><span class="count-up" data-target="41">0</span> / <span class="count-up" data-target="42">0</span></div>
+                    <div class="text-xs uppercase tracking-wider text-gray-400">Shoes</div>
+                </div>
+                                <div class="stat-card glass-effect p-6 rounded text-center">
+                    <div class="text-3xl font-light mb-2"><span class="count-up" data-target="107">0</span></div>
+                    <div class="text-xs uppercase tracking-wider text-gray-400">Chest</div>
+                </div>
+                                <div class="stat-card glass-effect p-6 rounded text-center">
+                    <div class="text-3xl font-light mb-2"><span class="count-up" data-target="77">0</span></div>
+                    <div class="text-xs uppercase tracking-wider text-gray-400">Waist</div>
+                </div>
+                                <div class="stat-card glass-effect p-6 rounded text-center">
+                    <div class="text-3xl font-light mb-2"><span class="count-up" data-target="90">0</span></div>
+                    <div class="text-xs uppercase tracking-wider text-gray-400">Hips</div>
+                </div>
+                <div class="stat-card glass-effect p-6 rounded text-center">
+                    <div class="text-3xl font-light mb-2">Brown</div>
+                    <div class="text-xs uppercase tracking-wider text-gray-400">Eye Color</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- VIDEOS SECTION -->
+    <section id="videos" class="py-20 px-4 max-w-7xl mx-auto">
+        <h2 class="section-title mb-16">Latest Videos & Reels</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="video-card aspect-video bg-gradient-to-br from-gray-900 to-black rounded overflow-hidden cursor-pointer" data-video-id="video1" data-video-url="Video2.mp4">
+                <video src="Video2.mp4" class="w-full h-full object-cover" muted autoplay loop></video>
+                <div class="video-info">
+                    <div class="text-lg font-light mb-2">Behind the Scenes</div>
+                    <p class="text-sm text-gray-400">walk</p>
+                </div>
+            </div>
+            <div class="video-card aspect-video bg-gradient-to-br from-gray-900 to-black rounded overflow-hidden cursor-pointer" data-video-id="video2" data-video-url="Video1.mp4">
+                <video src="Video1.mp4" class="w-full h-full object-cover" muted autoplay loop></video>
+                <div class="video-info">
+                    <div class="text-lg font-light mb-2">Editorial Reel</div>
+                    <p class="text-sm text-gray-400">showcase</p>
+                </div>
+            </div>
+            <div class="video-card aspect-video bg-gradient-to-br from-gray-900 to-black rounded overflow-hidden cursor-pointer" data-video-id="video3" data-video-url="Video4.mp4">
+                <video src="Video4.mp4" class="w-full h-full object-cover" muted autoplay loop></video>
+                <div class="video-info">
+                    <div class="text-lg font-light mb-2">Brand Campaign</div>
+                    <p class="text-sm text-gray-400">runway</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO MODAL/LIGHTBOX -->
+    <div id="videoModal" class="hidden fixed inset-0 bg-black/90 backdrop-blur-md z-[1000] flex items-center justify-center p-4">
+        <div class="relative w-full max-w-4xl">
+            <!-- Close Button -->
+            <button id="closeVideoModal" class="absolute -top-12 right-0 text-white text-3xl hover:text-gray-400 transition z-10">
+                <i class="fas fa-times"></i>
+            </button>
+
+            <!-- Video Container -->
+            <div class="relative w-full bg-black rounded overflow-hidden" style="padding-bottom: 56.25%;">
+                <video 
+                    id="videoPlayer" 
+                    class="absolute top-0 left-0 w-full h-full object-cover" 
+                    controls 
+                    playsinline
+                    preload="metadata">
+                </video>
+            </div>
+
+            <!-- Video Info -->
+            <div class="mt-6 text-center">
+                <h3 id="modalVideoTitle" class="text-2xl font-light mb-2">Video Title</h3>
+                <p id="modalVideoDesc" class="text-gray-400">Video Description</p>
+            </div>
+
+            <!-- Playlist Navigation -->
+            <div class="mt-8 flex justify-center gap-4">
+                <button id="prevVideo" class="px-6 py-2 border border-white text-white uppercase tracking-wider font-medium hover:bg-white hover:text-black transition rounded">
+                    <i class="fas fa-arrow-left mr-2"></i>Previous
+                </button>
+                <button id="nextVideo" class="px-6 py-2 border border-white text-white uppercase tracking-wider font-medium hover:bg-white hover:text-black transition rounded">
+                    Next<i class="fas fa-arrow-right ml-2"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="py-20 px-4 max-w-7xl mx-auto">
+        <h2 class="section-title mb-16">Get In Touch</h2>
+        
+        <div class="grid md:grid-cols-2 gap-12">
+            <!-- Contact Info -->
+            <div>
+                <h3 class="text-2xl font-light mb-8 tracking-wide">Contact Information</h3>
+                
+                <div class="space-y-6">
+                    <div class="pb-6 border-b border-white/10">
+                        <div class="text-xs uppercase tracking-wider text-gray-400 mb-2">Email</div>
+                        <a href="https://mail.google.com/mail/u/0/#inbox?compose=lqrsltcspnmgKSCtGHDjpCQQjpsLRSRSHBbHfVwVbQqLPFShtdQCnMCzcrmBstZlPHvHFDwhNVqTDZLsz" class="text-lg font-light hover:text-gray-400 transition">hatim.model.md@gmail.com</a>
+                    </div>
+                    <div class="pb-6 border-b border-white/10">
+                        <div class="text-xs uppercase tracking-wider text-gray-400 mb-2">Location</div>
+                        <p class="text-lg font-light">Fes , Morocco</p>
+                    </div>
+                    
+                    <div class="pb-6 border-b border-white/10">
+                        <div class="text-xs uppercase tracking-wider text-gray-400 mb-2">Agency</div>
+                        <p class="text-lg font-light">Elite Model Management</p>
+                    </div>
+                </div>
+
+                <h3 class="text-2xl font-light mt-8 mb-6 tracking-wide">Follow Me</h3>
+                <div class="flex gap-4">
+                    <a href="https://www.instagram.com/_hatimofficial?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==A" target="_blank" class="social-icon instagram w-12 h-12 border border-white/30 rounded-full flex items-center justify-center">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@hatimoffic?_r=1&_t=ZS-96mSblkVKlD" target="_blank" class="social-icon tiktok w-12 h-12 border border-white/30 rounded-full flex items-center justify-center">
+                        <i class="fab fa-tiktok"></i>
+                    </a>
+                    <a href="https://m.facebook.com/hatim.messi.338/?http_ref=eyJ0cyI6IjE3Nzk5Njk4NDUwNzAiLCJyIjoiaHR0cHM6XC9cL3d3dy5nb29nbGUuY29tXC8ifQ%3D%3D" target="_blank" class="social-icon facebook w-12 h-12 border border-white/30 rounded-full flex items-center justify-center">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <form id="contactForm" class="space-y-6">
+                <div>
+                    <label for="name" class="block text-xs uppercase tracking-wider text-gray-400 mb-3">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" required class="w-full form-input px-4 py-3 rounded">
+                </div>
+                
+                <div>
+                    <label for="email" class="block text-xs uppercase tracking-wider text-gray-400 mb-3">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="your@email.com" required class="w-full form-input px-4 py-3 rounded">
+                </div>
+                
+                <div>
+                    <label for="subject" class="block text-xs uppercase tracking-wider text-gray-400 mb-3">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="Collaboration opportunity" required class="w-full form-input px-4 py-3 rounded">
+                </div>
+                
+                <div>
+                    <label for="message" class="block text-xs uppercase tracking-wider text-gray-400 mb-3">Message</label>
+                    <textarea id="message" name="message" placeholder="Your message..." rows="5" required class="w-full form-input px-4 py-3 rounded resize-none"></textarea>
+                </div>
+                
+                <button type="submit" class="px-8 py-3 bg-white text-black uppercase tracking-wider font-medium hover:bg-gray-200 transition rounded">
+                    Send Message
+                </button>
+            </form>
+        </div>
+    </section>
+    <!-- FOOTER -->
+    <footer class="bg-gray-950 border-t border-white/10 py-12 px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-3 gap-8 mb-8 text-center md:text-left">
+                <div>
+                    <h4 class="text-lg font-light mb-4">HATIM</h4>
+                    <p class="text-sm text-gray-400">Professional Male Model</p>
+                </div>
+                
+                <div>
+                    <h4 class="text-sm uppercase tracking-wider font-light mb-4">Quick Links</h4>
+                    <div class="space-y-2 text-sm">
+                        <a href="#portfolio" class="text-gray-400 hover:text-white transition block">Portfolio</a>
+                        <a href="#about" class="text-gray-400 hover:text-white transition block">About</a>
+                        <a href="#contact" class="text-gray-400 hover:text-white transition block">Contact</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-sm uppercase tracking-wider font-light mb-4">Follow</h4>
+                    <div class="flex gap-4 justify-center md:justify-start">
+                        <a href="https://www.instagram.com/_hatimofficial?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="footer-social instagram text-gray-400 hover:text-white transition">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://m.facebook.com/hatim.messi.338/?http_ref=eyJ0cyI6IjE3Nzk5Njk4NDUwNzAiLCJyIjoiaHR0cHM6XC9cL3d3dy5nb29nbGUuY29tXC8ifQ%3D%3D" target="_blank" class="footer-social facebook text-gray-400 hover:text-white transition">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@hatimoffic?_r=1&_t=ZS-96mSblkVKlD" target="_blank" class="footer-social tiktok text-gray-400 hover:text-white transition">
+                            <i class="fab fa-tiktok"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 text-center">
+                <p class="text-sm text-gray-400">
+                    &copy; 2026 HATIM | Professional Male Model. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCROLL TO TOP BUTTON -->
+    <button id="scrollToTop" class="scroll-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
